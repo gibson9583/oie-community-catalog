@@ -1,0 +1,11 @@
+{
+    "version": "1.1.0",
+    "minEngineVersion": "4.6.0",
+    "maxEngineVersion": "4.7.0",
+    "installerUrl": "https://github.com/gibson9583/engine-thread-viewer/releases/download/v1.1.0/thread-viewer-1.1.0.zip",
+    "sha256": "e776b88a487652e3475773e57447dbca4e045a81ad78f5815e2785e574e0cde0",
+    "restartRequired": true,
+    "publishedAt": "2026-12-01T21:43:12Z",
+    "releaseNotesUrl": "https://github.com/gibson9583/engine-thread-viewer/releases/tag/v1.1.0",
+    "docsUrl": "https://raw.githubusercontent.com/gibson9583/engine-thread-viewer/v1.1.0/docs/store.md"
+}
