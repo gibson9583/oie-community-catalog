@@ -1,0 +1,15 @@
+{
+    "version": "1.4.0",
+    "ui": [
+        "web",
+        "swing"
+    ],
+    "minEngineVersion": "4.7.0",
+    "maxEngineVersion": "4.7.0",
+    "installerUrl": "https://github.com/diridium-com/role-based-access-control/releases/download/v1.4.0/rbac-1.4.0.zip",
+    "sha256": "bb9c7f3a5878c103ed5632d8052abad25df4da8056002bdda907eac8f1ca7bff",
+    "restartRequired": true,
+    "publishedAt": "2026-12-02T00:31:26Z",
+    "releaseNotesUrl": "https://github.com/diridium-com/role-based-access-control/releases/tag/v1.4.0",
+    "docsUrl": "https://raw.githubusercontent.com/diridium-com/role-based-access-control/v1.4.0/docs/store.md"
+}
