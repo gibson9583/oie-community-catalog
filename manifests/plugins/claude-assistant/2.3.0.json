@@ -1,0 +1,15 @@
+{
+    "version": "2.3.0",
+    "ui": [
+        "web",
+        "swing"
+    ],
+    "minEngineVersion": "4.6.0",
+    "maxEngineVersion": null,
+    "installerUrl": "https://github.com/matthydehoog/Claude-plugin-Eclipse-OIE/releases/download/v2.3.0/claude-assistant-2.3.0.zip",
+    "sha256": "42d28d5ccec1056ce9e65ea6a98d3ed0493fa6a146a08d914147230f956ac334",
+    "restartRequired": true,
+    "publishedAt": "2026-12-02T13:11:40Z",
+    "releaseNotesUrl": "https://github.com/matthydehoog/Claude-plugin-Eclipse-OIE/releases/tag/v2.3.0",
+    "docsUrl": "https://raw.githubusercontent.com/matthydehoog/Claude-plugin-Eclipse-OIE/v2.3.0/README.md"
+}
