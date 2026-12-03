@@ -1,0 +1,15 @@
+{
+    "version": "1.7.0",
+    "ui": [
+        "web",
+        "swing"
+    ],
+    "minEngineVersion": "4.6.0",
+    "maxEngineVersion": null,
+    "installerUrl": "https://github.com/matthydehoog/fhir-datatype-Eclipse-OIE/releases/download/v1.7.0/datatype-fhir-1.7.0.zip",
+    "sha256": "66b53afdb11adefae56c83911541c414a0a531d9ae77a4f0ef5bf6fb65b0d15f",
+    "restartRequired": true,
+    "publishedAt": "2026-12-03T20:19:55Z",
+    "releaseNotesUrl": "https://github.com/matthydehoog/fhir-datatype-Eclipse-OIE/releases/tag/v1.7.0",
+    "docsUrl": "https://raw.githubusercontent.com/matthydehoog/fhir-datatype-Eclipse-OIE/v1.7.0/README.md"
+}
