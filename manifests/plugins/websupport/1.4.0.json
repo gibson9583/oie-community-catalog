@@ -1,0 +1,12 @@
+{
+    "version": "1.4.0",
+    "ui": [],
+    "minEngineVersion": "4.5.2",
+    "maxEngineVersion": "4.7.0",
+    "installerUrl": "https://github.com/gibson9583/oie-web-support-plugin/releases/download/v1.4.0/websupport-1.4.0.zip",
+    "sha256": "d0da9d0dac2d7f9450295c49b5682e13621d5b295f2ab3215d5852d6007fba0d",
+    "restartRequired": true,
+    "publishedAt": "2026-12-11T18:17:59Z",
+    "releaseNotesUrl": "https://github.com/gibson9583/oie-web-support-plugin/releases/tag/v1.4.0",
+    "docsUrl": "https://raw.githubusercontent.com/gibson9583/oie-web-support-plugin/v1.4.0/docs/store.md"
+}
