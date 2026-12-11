@@ -1,0 +1,15 @@
+{
+    "version": "2.1.0",
+    "ui": [
+        "web",
+        "swing"
+    ],
+    "minEngineVersion": "4.6.0",
+    "maxEngineVersion": null,
+    "installerUrl": "https://github.com/matthydehoog/smtp-receiver-connector-Eclipse-OIE/releases/download/v2.1.0/smtp-receiver-connector-2.1.0.zip",
+    "sha256": "1e7184be996d664d0d761b8aed93e489642a5650c2c67f68efbeb12345aabbaf",
+    "restartRequired": true,
+    "publishedAt": "2026-12-10T16:04:31Z",
+    "releaseNotesUrl": "https://github.com/matthydehoog/smtp-receiver-connector-Eclipse-OIE/releases/tag/v2.1.0",
+    "docsUrl": "https://raw.githubusercontent.com/matthydehoog/smtp-receiver-connector-Eclipse-OIE/v2.1.0/README.md"
+}
