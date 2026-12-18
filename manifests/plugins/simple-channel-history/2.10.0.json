@@ -1,0 +1,15 @@
+{
+    "version": "2.10.0",
+    "ui": [
+        "web",
+        "swing"
+    ],
+    "minEngineVersion": "4.7.0",
+    "maxEngineVersion": "4.7.0",
+    "installerUrl": "https://github.com/diridium-com/simple-channel-history/releases/download/v2.10.0/simple-channel-history-2.10.0.zip",
+    "sha256": "b6213f0d387e98c2bef4e57553ad17baee7fdb6e1274d9be9a58fec6ede77322",
+    "restartRequired": true,
+    "publishedAt": "2026-12-18T17:58:56Z",
+    "releaseNotesUrl": "https://github.com/diridium-com/simple-channel-history/releases/tag/v2.10.0",
+    "docsUrl": "https://raw.githubusercontent.com/diridium-com/simple-channel-history/v2.10.0/docs/store.md"
+}
