@@ -1,0 +1,23 @@
+{
+    "id": "configmapgroups",
+    "name": "Configuration Map Groups",
+    "description": "Adds a Config Map Groups tab under Settings, in the Swing Administrator and in the web administrator (with Web Support), that organizes configuration map entries into groups, the same way channels are shown in channel groups. Keys stay flat, so $cfg, configurationMap.get and ${key} keep working. Groups can be exported to and imported from .cmgroup files. Works with the map in a file or in the database, and with Role-Based Access Control.",
+    "type": "plugin",
+    "publisher": "Matthy.J. de Hoog",
+    "repository": "https://github.com/matthydehoog/config_map_groups",
+    "homepage": "https://github.com/matthydehoog/config_map_groups",
+    "documentation": "https://github.com/matthydehoog/config_map_groups#readme",
+    "license": "MPL-2.0",
+    "authors": [
+        "Matthy.J. de Hoog"
+    ],
+    "keywords": [
+        "configuration map",
+        "config map",
+        "groups",
+        "settings",
+        "cfg",
+        "administration"
+    ],
+    "deprecated": false
+}
