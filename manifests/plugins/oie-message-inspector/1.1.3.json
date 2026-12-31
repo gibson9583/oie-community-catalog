@@ -1,0 +1,14 @@
+{
+    "version": "1.1.3",
+    "ui": [
+        "web"
+    ],
+    "minEngineVersion": "4.6.0",
+    "maxEngineVersion": "4.7.0",
+    "installerUrl": "https://github.com/GetingeDHS/oie-message-inspector/releases/download/v1.1.3/oie-message-inspector-1.1.3.zip",
+    "sha256": "66abdb856e77f98d96741da0c96925b9a685fb317155818680fc49d7f9b60afd",
+    "restartRequired": true,
+    "publishedAt": "2026-12-30T15:09:51Z",
+    "releaseNotesUrl": "https://github.com/GetingeDHS/oie-message-inspector/releases/tag/v1.1.3",
+    "docsUrl": "https://raw.githubusercontent.com/GetingeDHS/oie-message-inspector/v1.1.3/README.md"
+}
