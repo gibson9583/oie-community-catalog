@@ -1,0 +1,15 @@
+{
+    "version": "1.4.0",
+    "ui": [
+        "web",
+        "swing"
+    ],
+    "minEngineVersion": "4.6.0",
+    "maxEngineVersion": null,
+    "installerUrl": "https://github.com/matthydehoog/config_map_groups/releases/download/v1.4.0/configmapgroups-1.4.0.zip",
+    "sha256": "ac8816883b32365127a3a3a30d3370ccf29dbc89e619623beedc5edc91ce71de",
+    "restartRequired": true,
+    "publishedAt": "2027-01-01T22:38:57Z",
+    "releaseNotesUrl": "https://github.com/matthydehoog/config_map_groups/releases/tag/v1.4.0",
+    "docsUrl": "https://raw.githubusercontent.com/matthydehoog/config_map_groups/v1.4.0/README.md"
+}
